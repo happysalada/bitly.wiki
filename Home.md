@@ -6,10 +6,14 @@ https://lightning.bitflyer.jp/docs?lang=en#pagination
 
 bitFlyer/Lightning API
 
-①Get a list of commitments→HTTP request GET /v1/me/getexecutions 　　
+①Get a list of commitments
+→
+HTTP request GET /v1/me/getexecutions 　　
 Method　meGetExecutions()
 
-②Bit coin Ethernet Liam address for obtaining deposit→HTTP request →GET /v1/me/getaddresses
+②Bit coin Ethernet Liam address for obtaining deposit
+→
+HTTP request →GET /v1/me/getaddresses
 Method　meGetAddress()
 
 ### Tool
