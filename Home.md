@@ -17,6 +17,8 @@ https://medium.com/mercuryprotocol/how-to-create-your-own-private-ethereum-block
 https://book.ethereum-jp.net/first_use/realtimecompiler.html
 
 # 3. Reference for UI/UX
+### Management screen
+https://wrapbootstrap.com/theme/canvab-admin-dashboard-landing-pages-WB096HL7B
 
 # 4. How to Calculate 
 ### POLONIEX
