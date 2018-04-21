@@ -1,3 +1,6 @@
+By making use of this site you can declare it in 60 minutes
+
+
 1.95 million→O％
 
 1.95million〜3.30million 10%
