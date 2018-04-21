@@ -34,7 +34,7 @@ https://wrapbootstrap.com/theme/canvab-admin-dashboard-landing-pages-WB096HL7B
 https://freehtml5.co/page/6/
 ![Design](https://freehtml5.co/page/6/)
 
-### God for BitDuty
+### Good for BitDuty
 https://freehtml5.co/p-preview/?item=medical-premium-html5-bootstrap-website-template
 
 # 4. How to Calculate 
