@@ -11,6 +11,9 @@ https://insomnia.rest/
 ### cointracker
 https://www.cointracker.io/
 
+### freee
+https://www.freee.co.jp/kakuteishinkoku/cryptocurrency/
+
 ### Bittax
 https://bittax.jp/detail/eaf28eaacf801073/
 
