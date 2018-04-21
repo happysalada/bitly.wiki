@@ -53,7 +53,7 @@ https://freehtml5.co/p-preview/?item=medical-premium-html5-bootstrap-website-tem
 ### POLONIEX
 https://poloniex.com/
 
-JAPAN TAX rule
+JAPAN Income tax rule
 
 1.95 million→O％
 
