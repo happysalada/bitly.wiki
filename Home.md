@@ -1,5 +1,9 @@
 Welcome to the bitly wiki!
 
+# 0. API
+BitFlyer
+https://lightning.bitflyer.jp/docs?lang=en#pagination
+
 # 1. Reference for Service
 ### cointracker
 https://www.cointracker.io/
