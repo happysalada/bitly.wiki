@@ -11,3 +11,10 @@ https://medium.com/mercuryprotocol/how-to-create-your-own-private-ethereum-block
 https://book.ethereum-jp.net/first_use/realtimecompiler.html
 
 # 3. Reference for UI/UX
+
+# 4. How to Calculate 
+### Bittax
+https://bittax.jp/detail/eaf28eaacf801073/
+
+### POLONIEX
+https://poloniex.com/
