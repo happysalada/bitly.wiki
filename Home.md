@@ -20,6 +20,10 @@ https://book.ethereum-jp.net/first_use/realtimecompiler.html
 ### Management screen
 https://wrapbootstrap.com/theme/canvab-admin-dashboard-landing-pages-WB096HL7B
 
+### LP Design
+https://freehtml5.co/page/6/
+![Design](https://freehtml5.co/page/6/)
+
 # 4. How to Calculate 
 ### POLONIEX
 https://poloniex.com/
