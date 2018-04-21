@@ -4,6 +4,9 @@ Welcome to the bitly wiki!
 BitFlyer
 https://lightning.bitflyer.jp/docs?lang=en#pagination
 
+### Tool
+https://insomnia.rest/
+
 # 1. Reference for Service
 ### cointracker
 https://www.cointracker.io/
@@ -27,6 +30,9 @@ https://wrapbootstrap.com/theme/canvab-admin-dashboard-landing-pages-WB096HL7B
 ### LP Design
 https://freehtml5.co/page/6/
 ![Design](https://freehtml5.co/page/6/)
+
+### God for BitDuty
+https://freehtml5.co/p-preview/?item=medical-premium-html5-bootstrap-website-template
 
 # 4. How to Calculate 
 ### POLONIEX
