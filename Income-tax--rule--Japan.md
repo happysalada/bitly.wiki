@@ -25,4 +25,4 @@ By making use of this site you can declare it in 60 minutes
 生命保険加入で節税
 損益のあるアルトコインは年末に売る
 
-
+By uploading the transaction history of the corresponding exchanges, it is possible to automatically calculate the profit amount by virtual currency trading.
